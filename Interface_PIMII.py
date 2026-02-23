@@ -1,7 +1,6 @@
 # Interface_PIMII.py
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox, simpledialog
-from PIL import Image, ImageTk
 import csv
 import os
 import matplotlib.pyplot as plt
